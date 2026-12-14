@@ -1,0 +1,11 @@
+1.c
+1.txt
+2.c
+3.c
+a.out
+copy_paste.c
+f1.txt
+f2.txt
+f3.txt
+open.c
+pratice.c
